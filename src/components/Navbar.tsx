@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
   { label: "How It Works", href: "#how-it-works" },
@@ -41,6 +42,7 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
+          <ThemeToggle />
           <a href="#contact" className="btn-primary-glow px-5 py-2 rounded-lg text-sm font-semibold text-primary-foreground">
             Get Started
           </a>
@@ -71,9 +73,12 @@ const Navbar = () => {
                   {link.label}
                 </a>
               ))}
-              <a href="#contact" className="btn-primary-glow px-5 py-2.5 rounded-lg text-sm font-semibold text-primary-foreground text-center">
-                Get Started
-              </a>
+              <div className="flex items-center gap-3">
+                <ThemeToggle />
+                <a href="#contact" className="btn-primary-glow px-5 py-2.5 rounded-lg text-sm font-semibold text-primary-foreground text-center flex-1">
+                  Get Started
+                </a>
+              </div>
             </div>
           </motion.div>
         )}
