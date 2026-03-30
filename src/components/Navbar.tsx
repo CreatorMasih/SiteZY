@@ -73,9 +73,12 @@ const Navbar = () => {
                   {link.label}
                 </a>
               ))}
-              <a href="#contact" className="btn-primary-glow px-5 py-2.5 rounded-lg text-sm font-semibold text-primary-foreground text-center">
-                Get Started
-              </a>
+              <div className="flex items-center gap-3">
+                <ThemeToggle />
+                <a href="#contact" className="btn-primary-glow px-5 py-2.5 rounded-lg text-sm font-semibold text-primary-foreground text-center flex-1">
+                  Get Started
+                </a>
+              </div>
             </div>
           </motion.div>
         )}
