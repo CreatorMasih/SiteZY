@@ -42,6 +42,7 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
+          <ThemeToggle />
           <a href="#contact" className="btn-primary-glow px-5 py-2 rounded-lg text-sm font-semibold text-primary-foreground">
             Get Started
           </a>
