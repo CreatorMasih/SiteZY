@@ -23,7 +23,7 @@ const Footer = () => {
           </div>
 
           <p className="text-xs text-muted-foreground">
-            © 2026 SheetSync Studio. All rights reserved.
+            © 2026 SheetSync Studio · Powered by Chai & Late Night Coding ☕💻
           </p>
         </div>
       </div>
