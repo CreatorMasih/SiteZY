@@ -27,8 +27,8 @@ const Navbar = () => {
           <div className="w-8 h-8 rounded-lg btn-primary-glow flex items-center justify-center">
             <span className="text-sm font-bold text-primary-foreground">S</span>
           </div>
-          <span className="text-lg font-bold text-foreground">SheetSync</span>
-          <span className="text-xs font-mono text-muted-foreground hidden sm:block">studio</span>
+          <span className="text-lg font-bold text-foreground">SiteZY</span>
+          <span className="text-xs font-mono text-muted-foreground hidden sm:block">web studio</span>
         </a>
 
         {/* Desktop */}

@@ -6,8 +6,8 @@ const benefits = [
   { icon: DollarSign, title: "Cut Costs", description: "No expensive CMS licenses or developer hours for simple content changes." },
   { icon: Users, title: "Team-Friendly", description: "Anyone on your team can manage website content — no training needed." },
   { icon: Sparkles, title: "Always Fresh", description: "Your website content stays current with real-time synchronization." },
-  { icon: Lock, title: "Secure & Reliable", description: "Built on Google's infrastructure with enterprise-grade security." },
-  { icon: TrendingUp, title: "Scale Easily", description: "From 10 products to 10,000 — your spreadsheet scales with your business." },
+  { icon: Lock, title: "Secure & Reliable", description: "Built with modern standards and enterprise-grade security practices." },
+  { icon: TrendingUp, title: "Scale Easily", description: "From small business websites to larger systems, your platform scales with growth." },
 ];
 
 const BenefitsSection = () => {

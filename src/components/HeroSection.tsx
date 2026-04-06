@@ -3,7 +3,7 @@ import { ArrowRight, Zap, RefreshCw, Sheet } from "lucide-react";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center section-padding pt-32 overflow-hidden">
+    <section className="relative min-h-screen flex items-start md:items-center justify-center section-padding pt-36 md:pt-32 pb-16 overflow-hidden">
       {/* Background effects */}
       <div className="absolute inset-0 grid-pattern" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] animate-pulse-glow" />
@@ -19,7 +19,7 @@ const HeroSection = () => {
             className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 mb-8"
           >
             <span className="glow-dot" />
-            <span className="text-xs font-mono text-muted-foreground">Powered by Google Sheets</span>
+            <span className="text-xs font-mono text-muted-foreground">SiteZY • Client-Ready Web Solutions</span>
           </motion.div>
 
           {/* Heading */}
@@ -29,8 +29,8 @@ const HeroSection = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-4xl sm:text-5xl md:text-7xl font-black leading-tight tracking-tight mb-6"
           >
-            Build Websites That{" "}
-            <span className="gradient-text">Update Themselves</span>
+            We Build Websites That{" "}
+            <span className="gradient-text">Bring You Clients</span>
           </motion.h1>
 
           <motion.p
@@ -39,9 +39,9 @@ const HeroSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10"
           >
-            We build smart, self-manageable systems where your website content
-            updates in real-time — straight from a Google Sheet. No code, no
-            CMS, no hassle.
+            From business sites to custom dashboards, SiteZY delivers fast,
+            modern and responsive websites that are ready to present to your
+            audience and convert visitors into leads.
           </motion.p>
 
           {/* CTA */}
@@ -52,10 +52,10 @@ const HeroSection = () => {
             className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16"
           >
             <a href="#contact" className="btn-primary-glow px-8 py-3.5 rounded-xl text-base font-semibold text-primary-foreground flex items-center gap-2">
-              Start Your Project <ArrowRight size={18} />
+              Build My Website <ArrowRight size={18} />
             </a>
             <a href="#live-demo" className="glass px-8 py-3.5 rounded-xl text-base font-semibold text-foreground hover:border-primary/30 transition-colors flex items-center gap-2">
-              See Live Demo
+              View Live Demo
             </a>
           </motion.div>
 
@@ -67,9 +67,9 @@ const HeroSection = () => {
             className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto"
           >
             {[
-              { icon: RefreshCw, label: "Real-Time Sync", value: "< 2s" },
-              { icon: Sheet, label: "Google Sheets", value: "As CMS" },
-              { icon: Zap, label: "Zero Coding", value: "Required" },
+              { icon: RefreshCw, label: "Delivery Speed", value: "Fast" },
+              { icon: Sheet, label: "Custom Design", value: "100%" },
+              { icon: Zap, label: "Mobile Ready", value: "Always" },
             ].map((stat, i) => (
               <motion.div
                 key={stat.label}

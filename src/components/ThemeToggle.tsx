@@ -5,8 +5,7 @@ import { motion } from "framer-motion";
 const ThemeToggle = () => {
   const [isDark, setIsDark] = useState(() => {
     if (typeof window !== "undefined") {
-      return document.documentElement.classList.contains("dark") ||
-        (!localStorage.getItem("theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      return document.documentElement.classList.contains("dark") || localStorage.getItem("theme") !== "light";
     }
     return true;
   });
@@ -24,7 +23,7 @@ const ThemeToggle = () => {
   // Set initial theme on mount
   useEffect(() => {
     const saved = localStorage.getItem("theme");
-    if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+    if (saved !== "light") {
       document.documentElement.classList.add("dark");
       setIsDark(true);
     } else {

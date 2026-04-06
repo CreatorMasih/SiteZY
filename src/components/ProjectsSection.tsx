@@ -1,30 +1,48 @@
 import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
-const projects = [
+const liveProjects: Array<{
+  name: string;
+  category: string;
+  summary: string;
+  liveUrl?: string;
+  privateDemo?: boolean;
+}> = [
   {
-    title: "E-Commerce Catalog",
-    category: "Retail",
-    description: "A product catalog with 500+ items managed entirely through Google Sheets with real-time pricing updates.",
-    gradient: "from-primary/20 to-accent/20",
+    name: "Perfect Security Solution",
+    category: "CCTV Business",
+    summary: "Business website for CCTV services, products, and inquiry flow.",
+    liveUrl: "https://perfectsecuritysolution.in",
   },
   {
-    title: "Restaurant Menu",
-    category: "Food & Beverage",
-    description: "Dynamic menu with daily specials, dietary filters, and availability status updated from a single sheet.",
-    gradient: "from-neon-cyan/20 to-primary/20",
+    name: "Perfect Security Admin Panel",
+    category: "Admin Dashboard",
+    summary: "Admin panel to manage content and operations for the CCTV website.",
+    liveUrl: "https://admin.perfectsecuritysolution.in",
   },
   {
-    title: "Real Estate Listings",
-    category: "Property",
-    description: "Property listings with filters, image galleries, and pricing — all managed through spreadsheets.",
-    gradient: "from-accent/20 to-neon-cyan/20",
+    name: "Dantewada Circuit House Booking",
+    category: "Government Booking",
+    summary: "Booking system for circuit house reservations.",
+    liveUrl: "https://circuit-house-dantewada.vercel.app/",
   },
   {
-    title: "Event Directory",
-    category: "Events",
-    description: "An events platform with schedules, speakers, and tickets managed from Google Sheets with live updates.",
-    gradient: "from-primary/20 to-neon-cyan/20",
+    name: "Number System Binary Calculator",
+    category: "Utility Tool",
+    summary: "Binary calculator project for number system conversions and calculations.",
+    liveUrl: "https://binary-calculator-wine.vercel.app",
+  },
+  {
+    name: "WhatsApp Reminder Bot",
+    category: "Automation Bot",
+    summary: "WhatsApp automation bot that sends reminders automatically (no public live demo).",
+    privateDemo: true,
+  },
+  {
+    name: "Bhavya Bansal Portfolio",
+    category: "Portfolio",
+    summary: "Personal portfolio website with clean presentation and contact flow.",
+    liveUrl: "https://bhavyabansal.vercel.app/",
   },
 ];
 
@@ -36,37 +54,63 @@ const ProjectsSection = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-14"
         >
-          <span className="text-xs font-mono text-primary mb-3 block">PROJECTS</span>
+          <span className="text-xs font-mono text-primary mb-3 block">PROJECT SHOWCASE</span>
           <h2 className="text-3xl md:text-5xl font-black mb-4">
-            Built with <span className="gradient-text">SheetSync</span>
+            Live Projects <span className="gradient-text">We Deployed</span>
           </h2>
-          <p className="text-muted-foreground max-w-lg mx-auto">
-            Real-world projects powered by Google Sheets as a dynamic backend.
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            Direct links to selected live websites we built for business use-cases.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-          {projects.map((project, i) => (
-            <motion.div
-              key={project.title}
-              initial={{ opacity: 0, y: 30 }}
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          {liveProjects.length === 0 && (
+            <div className="md:col-span-2 xl:col-span-3 bento-item text-center">
+              <h3 className="text-lg font-bold text-foreground mb-2">No live projects added yet</h3>
+              <p className="text-sm text-muted-foreground">
+                Add your real deployed client projects in this file to showcase them here.
+              </p>
+            </div>
+          )}
+
+          {liveProjects.map((project, i) => (
+            <motion.article
+              key={project.name}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="bento-item group cursor-pointer"
+              transition={{ delay: i * 0.06 }}
+              className="bento-item flex flex-col"
             >
-              <div className={`w-full h-40 rounded-xl bg-gradient-to-br ${project.gradient} mb-4 flex items-center justify-center`}>
-                <span className="text-4xl opacity-50 group-hover:opacity-80 transition-opacity">🌐</span>
+              <div className="flex items-center justify-between mb-3">
+                <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-primary/10 text-primary">
+                  {project.category}
+                </span>
               </div>
-              <div className="flex items-center justify-between mb-2">
-                <span className="text-xs font-mono text-primary">{project.category}</span>
-                <ExternalLink size={14} className="text-muted-foreground group-hover:text-primary transition-colors" />
-              </div>
-              <h3 className="text-lg font-bold text-foreground mb-1">{project.title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">{project.description}</p>
-            </motion.div>
+              <h3 className="text-lg font-bold text-foreground mb-2">{project.name}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed mb-5">{project.summary}</p>
+
+              {project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:opacity-80 transition-opacity"
+                >
+                  View Live Demo <ArrowUpRight size={15} />
+                </a>
+              ) : project.privateDemo ? (
+                <span className="mt-auto inline-flex items-center text-sm font-semibold text-amber-500">
+                  Private automation • Demo on request
+                </span>
+              ) : (
+                <span className="mt-auto inline-flex items-center text-sm font-semibold text-muted-foreground">
+                  Live link coming soon
+                </span>
+              )}
+            </motion.article>
           ))}
         </div>
       </div>

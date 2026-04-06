@@ -7,7 +7,7 @@ const Footer = () => {
             <div className="w-7 h-7 rounded-lg btn-primary-glow flex items-center justify-center">
               <span className="text-xs font-bold text-primary-foreground">S</span>
             </div>
-            <span className="text-sm font-bold text-foreground">SheetSync Studio</span>
+            <span className="text-sm font-bold text-foreground">SiteZY</span>
           </div>
 
           <div className="flex items-center gap-6">
@@ -23,7 +23,7 @@ const Footer = () => {
           </div>
 
           <p className="text-xs text-muted-foreground">
-            © 2026 SheetSync Studio · Powered by Chai & Late Night Coding ☕💻
+            © 2026 SiteZY · Websites built to help businesses grow online.
           </p>
         </div>
       </div>

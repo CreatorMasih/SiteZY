@@ -1,35 +1,29 @@
 import { motion } from "framer-motion";
-import { LayoutGrid, ShoppingCart, BarChart3, Palette, Search, Shield } from "lucide-react";
+import { LayoutGrid, ShoppingCart, BarChart3, Palette, Shield } from "lucide-react";
 
 const services = [
   {
     icon: LayoutGrid,
     title: "Dynamic Websites",
-    description: "Fully responsive sites with content managed from Google Sheets. Update text, images, and layouts instantly.",
+    description: "Fully responsive websites that are easy to maintain, update, and scale with your business.",
     featured: true,
   },
   {
     icon: ShoppingCart,
     title: "Product Catalogs",
-    description: "Manage your entire product catalog — prices, descriptions, availability — from a single spreadsheet.",
+    description: "Showcase products, pricing, and offers with clean layouts designed to convert visitors.",
     featured: false,
   },
   {
     icon: BarChart3,
     title: "Dashboard Portals",
-    description: "Client dashboards that display real-time data pulled directly from your Google Sheets.",
+    description: "Business dashboards with clear data visualization and action-focused user experience.",
     featured: false,
   },
   {
     icon: Palette,
     title: "Custom UI/UX Design",
     description: "Premium, bespoke designs tailored to your brand with glassmorphism, animations, and modern aesthetics.",
-    featured: false,
-  },
-  {
-    icon: Search,
-    title: "SEO Optimization",
-    description: "Search-optimized pages with structured data, meta tags, and fast loading — all dynamically generated.",
     featured: false,
   },
   {
@@ -55,7 +49,7 @@ const ServicesSection = () => {
             What We <span className="gradient-text">Build</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Comprehensive web solutions powered by the simplicity of Google Sheets.
+            Comprehensive web solutions crafted to generate leads and improve trust.
           </p>
         </motion.div>
 

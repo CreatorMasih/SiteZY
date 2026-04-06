@@ -1,30 +1,30 @@
 import { motion } from "framer-motion";
-import { FileSpreadsheet, Code2, Globe, RefreshCw } from "lucide-react";
+import { LayoutDashboard, Code2, Globe, RefreshCw } from "lucide-react";
 
 const steps = [
   {
-    icon: FileSpreadsheet,
+    icon: LayoutDashboard,
     step: "01",
-    title: "Edit Your Sheet",
-    description: "Add or update content in a simple Google Sheets spreadsheet — products, prices, testimonials, anything.",
+    title: "Edit Your Content",
+    description: "Add or update website content from a clean admin-style workflow.",
   },
   {
     icon: Code2,
     step: "02",
-    title: "We Connect It",
-    description: "Our system bridges your sheet to your website using smart APIs that watch for changes automatically.",
+    title: "We Build & Connect",
+    description: "We structure your website and connect all required forms, CTAs, and business flow.",
   },
   {
     icon: RefreshCw,
     step: "03",
-    title: "Auto-Sync Magic",
-    description: "Changes appear on your website in under 2 seconds. No deploys, no waiting, no developer needed.",
+    title: "Fast Updates",
+    description: "New changes reflect quickly so your public website always feels up-to-date.",
   },
   {
     icon: Globe,
     step: "04",
-    title: "Go Live Instantly",
-    description: "Your website stays fresh and up-to-date. Filter, sort, and manage content like a pro — from a spreadsheet.",
+    title: "Go Live & Grow",
+    description: "Launch a polished website and focus on getting more leads and paying clients.",
   },
 ];
 
@@ -41,10 +41,10 @@ const HowItWorksSection = () => {
         >
           <span className="text-xs font-mono text-primary mb-3 block">HOW IT WORKS</span>
           <h2 className="text-3xl md:text-5xl font-black mb-4">
-            From <span className="gradient-text">Spreadsheet</span> to Website
+            From Idea to <span className="gradient-text">Live Website</span>
           </h2>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Four simple steps to a self-updating website that you control entirely from Google Sheets.
+            Four simple steps to a professional website your clients can trust.
           </p>
         </motion.div>
 

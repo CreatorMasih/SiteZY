@@ -96,9 +96,16 @@
   * {
     @apply border-border;
   }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  section[id] {
+    scroll-margin-top: 96px;
   }
   code, .font-mono {
     font-family: 'JetBrains Mono', monospace;
@@ -164,7 +171,7 @@
     transform: translateY(-4px);
   }
   .section-padding {
-    @apply py-24 px-4 md:px-8;
+    @apply py-16 sm:py-20 md:py-24 px-4 md:px-8;
   }
   .glow-dot {
     @apply w-2 h-2 rounded-full;

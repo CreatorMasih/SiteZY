@@ -3,21 +3,21 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Sarah Chen",
-    role: "CEO, TechRetail",
+    name: "Abhishek Daniel",
+    role: "CEO, Perfecct Security Solution",
     text: "We update our entire product catalog from a Google Sheet. Our team saves 20+ hours a week on content management.",
     rating: 5,
   },
   {
-    name: "Marcus Rivera",
+    name: "Kajal Padala",
     role: "Owner, FreshBites",
     text: "I change our restaurant menu every day from my phone. The website updates instantly. Absolute game-changer.",
     rating: 5,
   },
   {
-    name: "Elena Kowalski",
+    name: "Elena",
     role: "Director, PropVista",
-    text: "Managing 200+ property listings was a nightmare until SheetSync. Now my team handles it without any tech skills.",
+    text: "Managing 200+ property listings was a nightmare before this website revamp. Now my team handles everything smoothly.",
     rating: 5,
   },
 ];
